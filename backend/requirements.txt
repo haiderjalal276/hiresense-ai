@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pymupdf
+pandas
+scikit-learn
+joblib
+google-generativeai
+python-dotenv
+requests

@@ -1,0 +1,52 @@
+# Environment files
+.env
+*.env
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Python
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Backend generated files
+backend/models/*.joblib
+!backend/models/resume_classifier.joblib
+!backend/models/.gitkeep
+
+# Frontend dependencies and build output
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+coverage/
+
+# Local datasets and uploads
+Resume.csv
+*.csv
+!*.example.csv
+backend/data/*
+!backend/data/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
